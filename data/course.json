@@ -1,0 +1,13 @@
+{"title": "Intro to compound interest", "lessons": [
+ {"title": "What interest is", "level": 1, "teaches": ["interest", "principal"],
+  "script": "Interest is the fee a borrower pays for using money. The original amount is called the principal.",
+  "quiz": [{"q": "What is the original amount called?", "options": ["Principal", "Dividend", "Premium"], "answer": "Principal"}]},
+ {"title": "Compounding", "level": 2, "requires": ["interest", "principal"], "teaches": ["compounding"],
+  "script": "Compounding means you earn interest on past interest, so growth speeds up over time.",
+  "quiz": [{"q": "What does compounding add interest to?", "options": ["Past interest as well as principal", "Taxes", "Fees"], "answer": "Past interest as well as principal"},
+           {"q": "Who invented banks?", "options": ["Medici family", "Romans", "Nobody"], "answer": "Medici family"}]},
+ {"title": "APR vs APY", "level": 3, "requires": ["compounding", "inflation"], "teaches": ["apy"],
+  "script": "APY includes the effect of compounding during the year, while APR does not.",
+  "quiz": [{"q": "Which rate includes compounding?", "options": ["APY", "APR", "APY"], "answer": "APY"},
+           {"q": "Pick one", "options": ["Rule of 72", "Simple"], "answer": "Rule of 70"}]}
+]}
